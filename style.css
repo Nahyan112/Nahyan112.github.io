@@ -247,7 +247,29 @@ body {
 .project-content h3 {
   font-size: 28px;
   color: #1f2933;
+  margin-bottom: 8px;
+}
+
+.updated-label {
+  display: inline-block;
+  background: #facc15;
+  color: #1f2933;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 6px 12px;
   margin-bottom: 12px;
+  border-radius: 20px;
+}
+
+.visual-placeholder {
+  background: #f4efe7;
+  border: 2px dashed #1f2933;
+  color: #1f2933;
+  padding: 22px;
+  margin: 22px 0;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 6px;
 }
 
 .reflection {
@@ -279,6 +301,50 @@ body {
 .feedback-box h3 {
   font-size: 24px;
   margin-bottom: 12px;
+}
+
+/* Portfolio Revisions */
+.revisions-section {
+  background: #f4efe7;
+}
+
+.revision-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.revision-card {
+  background: white;
+  padding: 30px;
+  border-radius: 6px;
+  border-left: 6px solid #facc15;
+  box-shadow: 10px 10px 0 #1f2933;
+  transition: 0.3s;
+}
+
+.revision-card:hover {
+  transform: translateY(-6px);
+}
+
+.revision-card span {
+  display: inline-block;
+  background: #1f2933;
+  color: #facc15;
+  font-weight: bold;
+  padding: 8px 14px;
+  margin-bottom: 18px;
+}
+
+.revision-card h3 {
+  font-size: 23px;
+  margin-bottom: 12px;
+  color: #1f2933;
+}
+
+.revision-card p {
+  font-size: 17px;
 }
 
 /* Final Reflection */
@@ -339,4 +405,48 @@ footer {
   .project-card {
     grid-template-columns: 1fr;
   }
+
+  .revision-grid {
+    grid-template-columns: 1fr;
+  }
+}/* Learning Highlights */
+.learning-section {
+  background: #fffaf0;
+}
+
+.learning-timeline {
+  margin-top: 35px;
+  border-left: 5px solid #facc15;
+  padding-left: 30px;
+}
+
+.learning-item {
+  background: white;
+  padding: 26px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.learning-item::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  background: #facc15;
+  border: 4px solid #1f2933;
+  border-radius: 50%;
+  position: absolute;
+  left: -43px;
+  top: 30px;
+}
+
+.learning-item h3 {
+  font-size: 24px;
+  color: #1f2933;
+  margin-bottom: 10px;
+}
+
+.learning-item p {
+  font-size: 17px;
 }
